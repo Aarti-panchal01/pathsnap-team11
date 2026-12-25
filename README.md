@@ -2,6 +2,8 @@
 
 Dataset preparation, route-reference labeling, and candidate-feature tables for the PES University ML course project.
 
+![Comparison of the five models](results/plots/model_comparison_5models_plots.png)
+
 ## Reproduce the analysis
 
 From the repository root in Windows PowerShell, point `PATHSNAP_DATA_DIR` to the external dataset directory. The source data and large per-trip preprocessed/candidate-feature tables are not stored in this repository.
